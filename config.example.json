@@ -1,0 +1,5 @@
+{
+  "apiKey": "mkc_your_api_key_here",
+  "baseUrl": "https://api.minekuai.cn/panel/client-api",
+  "timeoutMs": 30000
+}
